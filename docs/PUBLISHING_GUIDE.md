@@ -103,3 +103,7 @@ Substack documents no per-post canonical URL setting. Test how the web version a
   - the link to the site.
 - **Use a post, not a LinkedIn Article.** Articles have no canonical setting and would create a competing duplicate.
 - **Check the preview card:** it is the site's Open Graph image, 1200 × 630.
+
+## Copyright review
+
+Confirm notices and rights in each article, figure, download, metadata and cross-post. Preserve MIT rights for expressly licensed Lab code and all applicable third-party rights. Follow [COPYRIGHT.md](../COPYRIGHT.md).

@@ -61,3 +61,7 @@ Architecture entries follow the fields in `src/content.config.ts`: summary, scop
 ## Visual standards
 
 See `VISUAL_VERIFICATION.md` and `DESIGN_SYSTEM.md`. A figure is published only once it is verified.
+
+## Copyright
+
+Follow [COPYRIGHT.md](../COPYRIGHT.md). Include attribution, copyright notices and applicable licences in original content, visual exports and downloadable materials. Never claim third-party or employer rights.
