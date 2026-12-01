@@ -19,3 +19,7 @@ npm ci && npm run dev
 ```
 
 The previous version of the site (2023) is preserved at the tag `legacy-halcyonic-2023` and the branch `archive/halcyonic-2023`.
+
+## Copyright
+
+© 2026 Saad Shaikh. All rights reserved except where expressly licensed. See [COPYRIGHT.md](COPYRIGHT.md).

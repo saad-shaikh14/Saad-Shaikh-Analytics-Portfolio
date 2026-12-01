@@ -43,6 +43,7 @@ const imageUrl = absoluteUrl(image);
 {!noCanonical && <link rel="canonical" href={canonicalUrl} />}
 <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
 <meta name="author" content={SITE.author} />
+<meta name="copyright" content={`© ${new Date().getUTCFullYear()} ${SITE.author}. All rights reserved except where expressly licensed.`} />
 
 <meta property="og:site_name" content={SITE.name} />
 <meta property="og:locale" content={SITE.locale} />
